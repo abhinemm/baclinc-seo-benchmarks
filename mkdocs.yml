@@ -1,0 +1,8 @@
+site_name: Baclinc SEO and AEO Benchmarks 2026
+site_description: SEO and AEO technical benchmarks guide for growth teams
+docs_dir: docs
+theme:
+  name: mkdocs
+
+nav:
+  - Home: index.md
